@@ -1,0 +1,61 @@
+# Grundeinstellungen der Website.
+# Texte mit Doppelpunkt bitte in "Anführungszeichen" setzen.
+
+name: Martin Weiß
+role: Akademischer Rat, Head of the VIBE Group
+affiliation: Clinical Psychology and Psychotherapy, University of Würzburg
+tagline: "I study how social interactions and emotions shape our decisions and our mental health, in the lab and in everyday life."
+photo: images/portrait.jpg
+
+# Adresse der fertigen Seite (für Google und Link-Vorschauen)
+url: https://martinwss.github.io
+
+# Kontakt. Das @ wird auf der Seite als [at] angezeigt, gegen Spam.
+email: martin.weiss@uni-wuerzburg.de
+phone: "+49 931 31-82378"
+address: "Department of Psychology I, Marcusstr. 9-11, Room 104, 97070 Würzburg, Germany"
+
+links:
+  VIBE Group: https://www.psychologie.uni-wuerzburg.de/en/bioklin/research/vibe-group/
+  Google Scholar: https://scholar.google.com/citations?user=hxu937QAAAAJ
+  ORCID: https://orcid.org/0000-0002-0569-0907
+  OSF: https://osf.io/d32ey
+
+# Farben
+colors:
+  ground: "#e6ede2"         # Hintergrund oben auf der Startseite
+  text: "#1d3f31"           # Schrift und Fußbereich
+  accent: "#b2452c"         # Terrakotta
+  second: "#43705a"         # Salbeigrün
+  third: "#7a5a12"          # Ocker
+
+# Word-Cloud auf der Startseite.
+#   size:   1 (klein) bis 5 (groß)
+#   search: Wortanfänge. Kommt einer davon im Titel oder im Feld "keywords" eines
+#           Artikels vor, gehört der Artikel zum Thema. Ohne Treffer ist das Wort nicht anklickbar.
+themes:
+  - {word: social interaction, size: 5, search: [social interaction, social contact, interaction partner, interacting with, friendship, interpersonal]}
+  - {word: mental health,      size: 4, search: [mental health, depress, anxi, borderline, psychotherap, fatigue]}
+  - {word: emotion,            size: 4, search: [emotion, affective, emoji, smiling, sad, anxi]}
+  - {word: everyday life,      size: 4, search: [everyday, daily life, daily situation, real life, ecological momentary]}
+  - {word: decision-making,    size: 4, search: [decision, ultimatum, dictator, bargaining, choice]}
+  - {word: trust,              size: 3, search: [trust, reputation, cooperation]}
+  - {word: personality,        size: 3, search: [personality, trait, big five, greed, egoism, extraversion, temperament, neuroticism]}
+  - {word: climate distress,   size: 3, search: [climate]}
+  - {word: self-beliefs,       size: 3, search: [self-belief]}
+  - {word: loneliness,         size: 2, search: [loneliness, isolation]}
+  - {word: fairness,           size: 2, search: [fairness, ultimatum, dictator, altruistic, prosocial]}
+  - {word: EEG,                size: 3, search: [eeg, electro, event-related, erp]}
+  - {word: virtual reality,    size: 2, search: [virtual]}
+  - {word: psychometrics,      size: 2, search: [psychometric, scale, validation, questionnaire]}
+  - {word: network analysis,   size: 2, search: [network]}
+  - {word: machine learning,   size: 1, search: [machine learning]}
+  - {word: open science,       size: 1, search: [open-source, robustness, reproducib]}
+
+# Publikationen
+publications:
+  on_homepage: 5            # so viele neueste Artikel stehen auf der Startseite
+  auto_update: true         # einmal pro Woche neue Artikel über die ORCID suchen
+  orcid: 0000-0002-0569-0907
+  include_preprints: false
+  ignore: []                # DOIs, die nie automatisch dazukommen sollen, z. B. [10.1234/abc]
